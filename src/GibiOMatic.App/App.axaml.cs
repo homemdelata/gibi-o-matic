@@ -27,6 +27,9 @@ public partial class App : Application, IAppHost
     private TrayController? _tray;
     private bool _exiting;
 
+    // Before any control exists: tooltips open above their control, never under the pointer.
+    static App() => GibiOMatic.App.Controls.ToolTipDefaults.Apply();
+
     // Parameterless constructor for the XAML designer.
     public App()
         : this(services: null)

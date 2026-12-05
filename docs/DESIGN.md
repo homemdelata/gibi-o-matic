@@ -119,4 +119,5 @@ The fonts are OFL and are embedded as static TTFs (Avalonia doesn't select axes 
 - **Confidence line**: "94% · title + number + publisher", in mono, in the level's color (≥ 80 `Ok`, ≥ 40 `Warn`, below that `Bad`).
 - **Notice (toast)**: top right of the page area, over every page; `Card` background, 1.5 border in `Ok` (`Bad` for an error), radius 8, soft shadow, medium text and a small close button. Closes by itself after 4 s; at most three stacked.
 - **"Advanced"**: a button that expands ("▸ Advanced" / "▾ Advanced") and reveals a section with a `Surface` background.
+- **Tooltip**: always above the control, with a 6 px gap (`ToolTipDefaults`), so it never covers what is under the pointer; a cover preview opens beside the cover. Never `Placement="Pointer"`.
 - **Icons**: stroke icons, 2 px, rounded corners (Lucide style), as geometry in `Themes/Icons.axaml`.
